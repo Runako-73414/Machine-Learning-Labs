@@ -12,13 +12,16 @@ Problem Statement
 
 The objective of this project is to design and optimize a fraud-detection system capable of identifying fraudulent mobile money transactions, particularly account-takeover attacks associated with SIM-swap fraud. The project will focus on mobile money transactions in Zimbabwe, where platforms such as EcoCash play an important role in digital financial services. SIM-swap attacks allow fraudsters to gain control of victims' mobile accounts and perform unauthorized transactions, resulting in financial losses. The system will aim to maintain high fraud-detection performance while reducing model size and inference latency to support practical deployment on resource-constrained infrastructure.
 
+
 Dataset
+
 Dataset: African Mobile Money Fraud Dataset
 
 Source: Hugging Face Datasets
 
 Description:
 The dataset contains mobile money transaction records designed for fraud-detection research. It includes information about transaction characteristics, mobile money platforms, fraud indicators and account activity. The project will focus on identifying records associated with Zimbabwe and EcoCash where available. Additional simulated transaction records may be generated to represent Zimbabwe-specific SIM-swap and account-takeover scenarios if the available data is insufficient.
+
 
 Key Features:
 
@@ -38,18 +41,22 @@ Unusual transaction times
 
 Fraud indicators and transaction labels
 
+
 Target Variable:
 
 Fraudulent or legitimate transaction
 Success Metrics
 
+
 Primary Metric:
 
 Fraud Detection Performance
 
+
 Target:
 
 Achieve a fraud-detection F1-score of at least 90%, subject to dataset quality and class balance
+
 
 Secondary Metrics:
 
@@ -65,6 +72,7 @@ Throughput
 
 Deployment Constraints
 
+
 The final model must aim to satisfy:
 
 Inference latency ≤ 50 milliseconds
@@ -72,7 +80,9 @@ Model Size ≤ 5 MB
 
 These constraints are intended to simulate deployment in resource-constrained mobile money transaction-processing environments.
 
+
 Planned Optimization Techniques
+
 
 The project will evaluate:
 
@@ -80,11 +90,13 @@ Model Pruning
 
 Remove less important model weights to reduce model complexity and storage requirements.
 
+
 Quantization
 
 Convert model parameters to lower-precision formats to decrease model size and potentially improve inference speed.
 
 The impact of each optimization technique will be measured using fraud-detection performance, inference latency and model-size comparisons.
+
 
 Expected Outcome
 
@@ -102,7 +114,9 @@ Demonstrates the effectiveness of pruning and quantization techniques
 
 Provides an efficient approach to detecting suspicious mobile money transactions in Zimbabwe
 
+
 FEASIBILITY
+
 
 The project is feasible because:
 
@@ -117,6 +131,7 @@ Python and machine-learning libraries such as Scikit-learn and PyTorch support t
 Model pruning and quantization techniques can be applied to reduce computational and storage requirements.
 
 The project requirements can be completed within the available development timeframe.
+
 
 CONCLUSION
 

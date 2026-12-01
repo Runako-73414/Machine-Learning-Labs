@@ -23,12 +23,19 @@ The dataset contains mobile money transaction records designed for fraud-detecti
 Key Features:
 
 Transaction amount
+
 Country and mobile money platform
+
 Recent SIM-card changes
+
 Device changes
+
 Multiple failed PIN attempts
+
 Unusual transaction locations
+
 Unusual transaction times
+
 Fraud indicators and transaction labels
 
 Target Variable:
@@ -47,10 +54,15 @@ Achieve a fraud-detection F1-score of at least 90%, subject to dataset quality a
 Secondary Metrics:
 
 Precision
+
 Recall
+
 Inference latency
+
 Model size
+
 Throughput
+
 Deployment Constraints
 
 The final model must aim to satisfy:
@@ -77,11 +89,17 @@ The impact of each optimization technique will be measured using fraud-detection
 Expected Outcome
 
 The expected outcome is a compressed machine-learning-based mobile money fraud-detection system that:
+
 Identifies fraudulent mobile money transactions, including SIM-swap-related account takeovers
+
 Achieves a fraud-detection F1-score of at least 90%, if supported by the dataset
+
 Meets the latency constraint of 50 milliseconds or less
+
 Remains smaller than 5 MB
+
 Demonstrates the effectiveness of pruning and quantization techniques
+
 Provides an efficient approach to detecting suspicious mobile money transactions in Zimbabwe
 
 FEASIBILITY
@@ -89,10 +107,15 @@ FEASIBILITY
 The project is feasible because:
 
 Publicly available African mobile money fraud datasets provide a starting point for model development and evaluation.
+
 Zimbabwe-specific financial inclusion data and research can provide additional context for the project.
+
 Simulated transaction records can supplement the dataset to represent SIM-swap and account-takeover scenarios.
+
 Python and machine-learning libraries such as Scikit-learn and PyTorch support the development and optimization of fraud-detection models.
+
 Model pruning and quantization techniques can be applied to reduce computational and storage requirements.
+
 The project requirements can be completed within the available development timeframe.
 
 CONCLUSION
